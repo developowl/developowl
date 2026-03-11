@@ -2,19 +2,15 @@
 > A developer who loves open-source, cloud, and community.<br>Dreaming of becoming a Kiwi. 🤣
 
 
-### Interests
-- Cloud Engineering (Azure)
-- Open Source & Infra (Kubernetes, OpenStack)
-- Developer Tools (VS Code, GitHub, Copilot)
-
-
 ### Community & Leadership
+- **PyCon Korea**
+  - Organizer(2026.03 ~ Present)
 - **OpenInfra Korea User Group**
   - Organizer(2025.09 ~ Present)    
 - **GREEDY Developer Club (Sejong Univ.)**
   - Member(2024.09 ~ Present)
-  - Organizer(2025.07 ~ 2026.03) / 190+ Developer Community [Discord](https://discord.gg/5GqcheQb)  
-  - **GreedyCon 2025**, 2‑day on-campus tech conference (200+ attendees)  
+  - Organizer(2025.07 ~ Present) / 200+ Developer Community [Discord](https://discord.gg/5GqcheQb)  
+  - Organized **[GreedyCon 2025]**, 2‑day on-campus tech conference (200+ attendees)  
 
 
 ### Main contributions
@@ -25,7 +21,7 @@
 
 ### Education
 - **Sejong University** — B.S. in Electronic Engineering + Computer Science (2021.03 ~ 2027.02, Expected) 
-- **Hyundai AutoEver Mobility SW School — Cloud Track** (2025.12 ~ 2026.06)  
+- **Hyundai AutoEver Mobility SW School — Cloud Track** (2025.12 ~ 2026.06, Expected)  
 
 
 ### Connect with Me
