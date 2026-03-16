@@ -4,13 +4,13 @@
 
 ### Community & Leadership
 - **PyCon Korea**
-  - Organizer(2026.03 ~ Present)
+  - Organizer (2026.03 ~ Present)
 - **OpenInfra Korea User Group**
-  - Organizer(2025.09 ~ Present)    
+  - Organizer (2025.09 ~ Present)    
 - **GREEDY Developer Club (Sejong Univ.)**
-  - Member(2024.09 ~ Present)
-  - Organizer(2025.07 ~ Present) / 200+ Developer Community [Discord](https://discord.gg/5GqcheQb)  
-  - Organized **[GreedyCon 2025]**, 2‑day on-campus tech conference (200+ attendees)  
+  - Organizer (2025.07 ~ 2026.03) / 200+ Developer Community [Discord](https://discord.gg/5GqcheQb)
+  - Organized **[GreedyCon 2025]**, 2‑day on-campus tech conference (200+ attendees)
+  - Member (2024.09 ~ Present)  
 
 
 ### Main contributions
