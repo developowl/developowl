@@ -15,7 +15,7 @@
 
 ### Main contributions
 - Kubernetes organization [Member](https://github.com/orgs/kubernetes/people?query=developowl)
-- Kubernetes/website [Korean Reviewer](https://github.com/orgs/kubernetes/teams/sig-docs-ko-reviews)
+- Kubernetes SIG-Docs [Approver](https://github.com/orgs/kubernetes/teams/sig-docs-ko-owners)
 - **[CNCF Contributor Card](https://contribcard.cncf.io/developowl)**
 
 
