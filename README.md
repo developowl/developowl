@@ -21,7 +21,13 @@
 
 ### Education
 - **Sejong University** — B.S. in Electronic Engineering + Computer Science (2021.03 ~ 2027.02, Expected) 
-- **Hyundai AutoEver Mobility SW School — Cloud Track** (2025.12 ~ 2026.06, Expected)  
+- **Hyundai AutoEver Mobility SW School — Cloud Track** (2025.12 ~ 2026.06)
+
+
+### [Certifications(credly)](https://www.credly.com/users/jihoon-shin.4f957adf/edit/badges/credly)
+- **CKA**: Certified Kubernetes Administrator
+- **CKAD**: Certified Kubernetes Application Developer
+- **KCNA**: Kubernetes and Cloud Native Associate
 
 
 ### Connect with Me
