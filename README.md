@@ -14,14 +14,14 @@
 
 
 ### Main contributions
+- Kubernetes SIG-Docs [Approver](https://github.com/orgs/kubernetes/teams/sig-docs-ko-owners) & [Reviewer](https://github.com/orgs/kubernetes/teams/sig-docs-ko-reviews)
 - Kubernetes organization [Member](https://github.com/orgs/kubernetes/people?query=developowl)
-- Kubernetes SIG-Docs [Approver](https://github.com/orgs/kubernetes/teams/sig-docs-ko-owners)
 - **[CNCF Contributor Card](https://contribcard.cncf.io/developowl)**
 
 
 ### Education
 - **Sejong University** — B.S. in Electronic Engineering + Computer Science (2021.03 ~ 2027.02, Expected) 
-- **Hyundai AutoEver Mobility SW School — Cloud Track** (2025.12 ~ 2026.06)
+- **Hyundai AutoEver Mobility SW School** — Cloud Track (2025.12 ~ 2026.06)
 
 
 ### [Certifications(credly)](https://www.credly.com/users/jihoon-shin.4f957adf/edit/badges/credly)
